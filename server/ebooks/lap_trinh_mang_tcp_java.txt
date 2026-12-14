@@ -1,0 +1,800 @@
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.
+CHUONG 1: GIAO THUC TCP VA MO HINH CLIENT-SERVER
+=================================================
+1. Vi sao chon TCP cho he thong thu vien truc tuyen?
+- Dam bao toan ven du lieu, khong mat goi tin, dung thu tu byte.
+- Co co che bat tay 3 buoc (SYN, SYN-ACK, ACK) va kiem soat tac nghen.
+2. Xu ly dinh goi / tach goi (Packet Sticking & Splitting):
+- Su dung Length-Prefixed Framing: 4 byte do dai + N byte payload UTF-8.
+- Su dung DataInputStream.readFully() de doc du chinh xac N byte.
+3. Dong thoi va Giao dich:
+- Su dung ThreadPoolExecutor o Server + SELECT ... FOR UPDATE trong DB.

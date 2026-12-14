@@ -1,0 +1,420 @@
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.
+TOM TAT NGUYEN TAC CLEAN CODE
+==============================
+1. Dat ten bien, ham, lop ro nghia.
+2. Ham ngan gon, moi ham lam dung 1 nhiem vu.
+3. Khong lap code (DRY).
+4. Xu ly ngoai le ro rang, khong nuot loi im lang.
+5. Viet unit test de bao ve hanh vi he thong.

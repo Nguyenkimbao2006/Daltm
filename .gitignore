@@ -1,0 +1,23 @@
+# Target Java & Maven build artifacts
+target/
+**/target/
+**/dependency-reduced-pom.xml
+*.class
+*.log
+logs/
+data/
+downloads/
+*.mv.db
+*.trace.db
+*.jks
+*.p12
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
